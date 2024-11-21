@@ -1,1 +1,1 @@
-Welcome to the simulations-platform wiki!
+Welcome to the Artificial Intelligence-Based Platform for Simulation Management and Analysis wiki!
