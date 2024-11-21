@@ -1,5 +1,3 @@
-# Project Calendar
-
 This calendar outlines the weekly goals and tasks for the project.
 
 | Week | Dates        | Purpose                                    | Key Tasks                                      |
