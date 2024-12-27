@@ -13,6 +13,6 @@ This calendar outlines the weekly goals and tasks for the project.
 | 4    | 28/11/2024 | Chatbot and Read about RAG                                 | - Integrate a Chatbot into the Experiment Details Page   | 
 |      |            |                                                            | - Incorporate Simulator Code into the Project |            
 |      |             |                                                           | - Review and Understand RAG Documentation      |
-| 5    | 05/12/2024 |                        |                                |
+| 5    | 27/12/2024 |                        |                                |
 |      |            |                                                            |     |            
 |      |             |                                                           |       |
