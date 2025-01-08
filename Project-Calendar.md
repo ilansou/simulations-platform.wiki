@@ -17,4 +17,6 @@ This calendar outlines the weekly goals and tasks for the project.
 |      |            |                                                            | - Identified necessary corrections |
 |      |            |                                                            | - Updated buttons in the interface |
 |      |            |                                                            | - Attempting to run the code within the project framework |            
-| 9    | 02/01/2025 |       
+| 10   | 08/01/2025 | Researching LLMs, Database Integration, and LLM Analysis   | - Researching suitable adapted LLM models |
+|      |            |                                                      | - Implementing database integration into the platform using Docker |
+|      |            |                                           | - Exploring the previous project methods for using the LLM to analyze results |
