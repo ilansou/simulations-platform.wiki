@@ -20,3 +20,8 @@ This calendar outlines the weekly goals and tasks for the project.
 | 10   | 08/01/2025 | Researching LLMs, Database Integration, and LLM Analysis   | - Researching suitable adapted LLM models |
 |      |            |                                                      | - Integrating database into the platform using Docker |
 |      |            |                                           | - Exploring the previous project methods for using the LLM to analyze results |
+| 11   | 22/01/2025 | Meeting with Scientific Supervisor        |  -Discussed proper setup of MongoDB and Docker, resolving existing errors |
+|      |            |                                           | - Reviewed and fixed configuration issues
+|      |            |                                           | - Set goals for the upcoming week
+|      |            |                                           | - Discussed best practices for working with Alpha report
+|      |            |                                           | - Planned steps for creating a project-related video
