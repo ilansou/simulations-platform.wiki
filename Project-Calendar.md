@@ -23,3 +23,9 @@ This calendar outlines the weekly goals and tasks for the project.
 | 12   | 22/01/2025 | Finalizing Database and Report Writing |- Complete the database setup by adding a new Docker image and connecting it to the instance |
 |      |            |                                           |- Resolve configuration issues and ensure proper integration |
 |      |            |                                           |- Write the written part of the Alpha report |
+| 17   | 26/02/2025 | Adaptation to WSL |- Runing simulations using WSL  |
+| 18   | 05/03/2025 | Dataset generation and download feature |- Execute simulations to generate dataset for RAG component - look at output files for each experiment and learn what they represent  |
+|      |            |                                           |- Add a functionality of downloading the output files from our platform (from streamlit) |
+| 19   | 12/03/2025 | DeepSeek implementation |- Deepseek r1 guide (of MongoDB) - try to execute it in your computers |
+|      |            |                                           |- Implement Deepseek r1 in the project |
+
