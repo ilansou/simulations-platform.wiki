@@ -28,4 +28,10 @@ This calendar outlines the weekly goals and tasks for the project.
 |      |            |                                           |- Add a functionality of downloading the output files from our platform (from streamlit) |
 | 19   | 12/03/2025 | DeepSeek implementation |- Deepseek r1 guide (of MongoDB) - try to execute it in your computers |
 |      |            |                                           |- Implement Deepseek r1 in the project |
+| 20   | 19/03/2025   | Fine-tuning Prep & Background Execution     | - Plan the fine-tuning strategy using DeepSeek |
+|      |              |                                            | - Implement background threading for simulations |
+|      |              |                                            | - Fix Re-run button logic to avoid UI freezing |
+| 21   | 26/03/2025   | RAG Testing & Model Launch                  | - Test query interface for the model           |
+|      |              |                                            | - Handle simulation output paths and folders   |
+|      |              |                                            | - Launch fine-tuned model and verify responses |               
 
