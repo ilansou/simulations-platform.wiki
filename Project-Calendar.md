@@ -11,18 +11,18 @@
 | 3    | 21/11/2024 | Platform Translation (to Streamlit) & Report | - Familiarization with Streamlit                   |
 |      |            |                                                    | - Set up Streamlit development environment                                     |
 |      |            |                                                    | - Proposal Report                                                              |
-| 4    | 28/11/2024 | Chatbot and RAG Research                         | - Integrate a Chatbot into the Experiment Details Page                          |
+| 4    | 28/11/2024 | Chatbot and RAG Research                         | - Integrate a Chatbot into the Experiment Details Page   |                       |
 |      |            |                                                    | - Finalize Proposal Report   
 |
 |      |            |                                                    | - Read & summarize RAG documentation   
 |                                 
-| 5    | 05/12/2024 | Simulator Integration & Initial Testing       | - Merge Simulator Code into the Project             
+| 5    | 05/12/2024 | Simulator Integration & Initial Testing       | - Merge Simulator Code into the Project           |  
 |                              
 |      |            |                                             | - Perform initial tests of the integrated components 
 |
 |      |            |                                                 | - Debug and fix immediate integration issues
 |
-| 8    | 26/12/2024 | Run Simulator and Correct Buttons placement         | - Discussed how to properly launch the project                                |
+| 8    | 26/12/2024 | Run Simulator and Correct Buttons placement         | - Discussed how to properly launch the project        |                        |
 |      |            |                                                    | - Identified necessary corrections                                             |
 |      |            |                                                    | - Updated buttons in the interface                                             |
 |      |            |                                                    | - Attempting to run the code within the project framework                      |
