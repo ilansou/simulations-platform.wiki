@@ -21,38 +21,26 @@
 |      |            |                                                    | - Identified necessary corrections            |
 |      |            |                                                    | - Updated buttons in the interface      |                                       
 |      |            |                                                    | - Attempting to run the code within the project framework   |
-| 9    | 02/01/2025 | Researching LLMs, LLM Analysis                | - Researching suitable adapted LLM models           |                                                  |
-|      |            |                                                    | - Exploring previous project methods for using LLM to analyze results           |
-| 10   | 08/01/2025 | Database Integration                   | - Integrating database into the platform using Docker        |                 
-|
+| 9    | 02/01/2025 | Researching LLMs, LLM Analysis                | - Researching suitable adapted LLM models           |                                   
+|      |            |                                                    | - Exploring previous project methods for using LLM to analyze results     |
+| 10   | 08/01/2025 | Database Integration                   | - Integrating database into the platform using Docker        |  
 | 11   | 15/01/2025 | Continue Database Integration          | - Address any issues with database integration       |              
-|
-|      |            |                                                    | - Ensure data consistency and reliability                  
-|
+|      |            |                                                    | - Ensure data consistency and reliability                  |
 | 12   | 22/01/2025 | Finalizing Database and Alpha Report       | - Complete database setup (Docker, connections)         |            
-|
-|      |            |                                                    | - Start Alpha Report 
-|
+|      |            |                                                    | - Start Alpha Report  |
 | 13   | 29/01/2025 | Alpha Report                                     | - Complete Alpha Report                |
-|
-|      |            |                                                    | - Recording the video 
-|
-| 14   | 05/02/2025 | LLM Selection & Integration Planning              | - Select specific LLM model based on research       |       
-|
-|      |            |                                                    | - Develop integration architecture for LLM
-|
+|      |            |                                                    | - Recording the video |
+| 14   | 05/02/2025 | LLM Selection & Integration Planning              | - Select specific LLM model based on research       |    
+|      |            |                                                    | - Develop integration architecture for LLM   |
 | 16   | 19/02/2025 | Adaptation to WSL                                     | - WSL Configuration             | 
-|
-|      |            |                                                    | - Create new Database in order to run simulations using WSL 
-|
-| 17   | 26/02/2025 | Adaptation to WSL (continuation)                | - Resolve the configuration issues         |                                       |
+|      |            |                                                    | - Create new Database in order to run simulations using WSL |
+| 17   | 26/02/2025 | Adaptation to WSL (continuation)                | - Resolve the configuration issues         |                    
 |      |            |                                                    | - Be able to run simulations from WSL terminal
-|
-| 18   | 05/03/2025 | Dataset generation and download feature             | - Execute simulations to generate dataset for RAG component   |                   |
-|      |            |                                                    | - Understand simulation output files                                           |
-|      |            |                                                    | - Add functionality to download output files from Streamlit platform           |
-| 19   | 12/03/2025 | DeepSeek implementation                            | - Deepseek r1 guide (MongoDB) - test execution                                 |
-|      |            |                                                    | - Implement Deepseek r1 in the project                                         |
+| 18   | 05/03/2025 | Dataset generation and download feature             | - Execute simulations to generate dataset for RAG component   |                 
+|      |            |                                                    | - Understand simulation output files                         |
+|      |            |                                                    | - Add functionality to download output files from Streamlit platform    |       
+| 19   | 12/03/2025 | DeepSeek implementation                            | - Deepseek r1 guide (MongoDB) - test execution    |                             
+|      |            |                                                    | - Implement Deepseek r1 in the project           |
 | 20   | 19/03/2025 | Fine-tuning Prep & Background Execution             | - Plan the fine-tuning strategy using DeepSeek                                |
 |      |            |                                                    | - Implement background threading for simulations                               |
 |      |            |                                                    | - Fix Re-run button logic to avoid UI freezing                                |
