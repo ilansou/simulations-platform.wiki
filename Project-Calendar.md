@@ -8,8 +8,7 @@
 | 2    | 15/11/2024 | Review Previous Projects (Project 1 & 2)            | - Review codebase for Project 1 and Project 2                                   |
 |      |            |                                                    | - Document understanding of project context, purpose, and technologies used     |
 |      |            |                                                    | - Identify relevant aspects for current project                                 |
-| 3    | 21/11/2024 | Platform Translation (to Streamlit) & Report | - Familiarization with Streamlit                                              
-|
+| 3    | 21/11/2024 | Platform Translation (to Streamlit) & Report | - Familiarization with Streamlit                   |
 |      |            |                                                    | - Set up Streamlit development environment                                     |
 |      |            |                                                    | - Proposal Report                                                              |
 | 4    | 28/11/2024 | Chatbot and RAG Research                         | - Integrate a Chatbot into the Experiment Details Page                          |
