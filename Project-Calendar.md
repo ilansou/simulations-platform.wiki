@@ -3,31 +3,24 @@
 
 | Week | Dates        | Purpose                                           | Key Tasks                               |
 |------|-------------|----------------------------------------------------|---------------------------------------------------------------------------|
-| 1    | 07/11/2024 | Initial Project Meeting                           | - Team introductions      |                                                      |
-|      |            |                                                    | - Project overview and context explanation                                     |
-| 2    | 15/11/2024 | Review Previous Projects (Project 1 & 2)            | - Review codebase for Project 1 and Project 2     |                              |
-|      |            |                                                    | - Document understanding of project context, purpose, and technologies used     |
-|      |            |                                                    | - Identify relevant aspects for current project                                 |
-| 3    | 21/11/2024 | Platform Translation (to Streamlit) & Report | - Familiarization with Streamlit      |
-|             
-|      |            |                                                    | - Set up Streamlit development environment                                     |
-|      |            |                                                    | - Proposal Report                                                              |
-| 4    | 28/11/2024 | Chatbot and RAG Research                         | - Integrate a Chatbot into the Experiment Details Page   |
-|
-|      |            |                                                  | - Finalize Proposal Report   
-|
-|      |            |                                                    | - Read & summarize RAG documentation   
-|                                 
-| 5    | 05/12/2024 | Simulator Integration & Initial Testing       | - Merge Simulator Code into the Project            |
-|                              
-|      |            |                                             | - Perform initial tests of the integrated components 
-|
-|      |            |                                                 | - Debug and fix immediate integration issues
-|
-| 8    | 26/12/2024 | Run Simulator and Correct Buttons placement         | - Discussed how to properly launch the project        |                        |
-|      |            |                                                    | - Identified necessary corrections                                             |
-|      |            |                                                    | - Updated buttons in the interface                                             |
-|      |            |                                                    | - Attempting to run the code within the project framework                      |
+| 1    | 07/11/2024 | Initial Project Meeting                           | - Team introductions      |                                                      
+|      |            |                                                    | - Project overview and context explanation        |
+| 2    | 15/11/2024 | Review Previous Projects (Project 1 & 2)            | - Review codebase for Project 1 and Project 2     |             
+|      |            |                                                    | - Document understanding of project context, purpose, and technologies used |
+|      |            |                                                    | - Identify relevant aspects for current project        |
+| 3    | 21/11/2024 | Platform Translation (to Streamlit) & Report | - Familiarization with Streamlit    |           
+|      |            |                                                    | - Set up Streamlit development environment       |
+|      |            |                                                    | - Proposal Report                             |
+| 4    | 28/11/2024 | Chatbot and RAG Research                         | - Integrate a Chatbot into the Experiment Details Page  |
+|      |            |                                                  | - Finalize Proposal Report  |
+|      |            |                                                    | - Read & summarize RAG documentation   |                                 
+| 5    | 05/12/2024 | Simulator Integration & Initial Testing       | - Merge Simulator Code into the Project            |                            
+|      |            |                                             | - Perform initial tests of the integrated components |
+|      |            |                                                 | - Debug and fix immediate integration issues  |
+| 8    | 26/12/2024 | Run Simulator and Correct Buttons placement         | - Discussed how to properly launch the project        |  
+|      |            |                                                    | - Identified necessary corrections            |
+|      |            |                                                    | - Updated buttons in the interface      |                                       
+|      |            |                                                    | - Attempting to run the code within the project framework   |
 | 9    | 02/01/2025 | Researching LLMs, LLM Analysis                | - Researching suitable adapted LLM models           |                                                  |
 |      |            |                                                    | - Exploring previous project methods for using LLM to analyze results           |
 | 10   | 08/01/2025 | Database Integration                   | - Integrating database into the platform using Docker        |                 
