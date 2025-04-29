@@ -1,30 +1,59 @@
 ### This calendar outlines the weekly goals and tasks for the project.
 
 
-| Week | Dates        | Purpose                                            | Key Tasks                               |
+| Week | Dates        | Purpose                                           | Key Tasks                               |
 |------|-------------|----------------------------------------------------|---------------------------------------------------------------------------|
 | 1    | 07/11/2024 | Initial Project Meeting                           | - Team introductions                                                            |
 |      |            |                                                    | - Project overview and context explanation                                     |
 | 2    | 15/11/2024 | Review Previous Projects (Project 1 & 2)            | - Review codebase for Project 1 and Project 2                                   |
 |      |            |                                                    | - Document understanding of project context, purpose, and technologies used     |
 |      |            |                                                    | - Identify relevant aspects for current project                                 |
-| 3    | 21/11/2024 | Platform Translation (to Streamlit) & Report | - Familiarization with Streamlit                                               |
+| 3    | 21/11/2024 | Platform Translation (to Streamlit) & Report | - Familiarization with Streamlit                                              
+|
 |      |            |                                                    | - Set up Streamlit development environment                                     |
 |      |            |                                                    | - Proposal Report                                                              |
-| 4    | 28/11/2024 | Chatbot and Read about RAG                         | - Integrate a Chatbot into the Experiment Details Page                          |
-|      |            |                                                    | - Incorporate Simulator Code into the Project                                  |
-|      |            |                                                    | - Review and Understand RAG Documentation                                      |
+| 4    | 28/11/2024 | Chatbot and RAG Research                         | - Integrate a Chatbot into the Experiment Details Page                          |
+|      |            |                                                    | - Finalize Proposal Report   
+|
+|      |            |                                                    | - Read & summarize RAG documentation   
+|                                 
+| 5    | 05/12/2024 | Simulator Integration & Initial Testing       | - Merge Simulator Code into the Project             
+|                              
+|      |            |                                             | - Perform initial tests of the integrated components 
+|
+|      |            |                                                 | - Debug and fix immediate integration issues
+|
 | 8    | 26/12/2024 | Run Simulator and Correct Buttons placement         | - Discussed how to properly launch the project                                |
 |      |            |                                                    | - Identified necessary corrections                                             |
 |      |            |                                                    | - Updated buttons in the interface                                             |
 |      |            |                                                    | - Attempting to run the code within the project framework                      |
-| 10   | 08/01/2025 | Researching LLMs, Database Integration, LLM Analysis | - Researching suitable adapted LLM models                                      |
-|      |            |                                                    | - Integrating database into the platform using Docker                           |
+| 9    | 02/01/2025 | Researching LLMs, LLM Analysis                | - Researching suitable adapted LLM models                                                             |
 |      |            |                                                    | - Exploring previous project methods for using LLM to analyze results           |
-| 12   | 22/01/2025 | Finalizing Database and Report Writing             | - Complete database setup (new Docker image, connection)                         |
-|      |            |                                                    | - Resolve configuration issues and ensure proper integration                     |
-|      |            |                                                    | - Write the written part of the Alpha report                                   |
-| 17   | 26/02/2025 | Adaptation to WSL                                 | - Running simulations using WSL                                                |
+| 10   | 08/01/2025 | Database Integration                   | - Integrating database into the platform using Docker                         
+|
+| 11   | 15/01/2025 | Continue Database Integration          | - Address any issues with database integration                     
+|
+|      |            |                                                    | - Ensure data consistency and reliability                  
+|
+| 12   | 22/01/2025 | Finalizing Database and Alpha Report       | - Complete database setup (Docker, connections)                     
+|
+|      |            |                                                    | - Start Alpha Report 
+|
+| 13   | 29/01/2025 | Alpha Report                                     | - Complete Alpha Report                
+|
+|      |            |                                                    | - Recording the video 
+|
+| 14   | 05/02/2025 | LLM Selection & Integration Planning              | - Select specific LLM model based on research              
+|
+|      |            |                                                    | - Develop integration architecture for LLM
+|
+| 16   | 19/02/2025 | Adaptation to WSL                                     | - WSL Configuration              
+|
+|      |            |                                                    | - Create new Database in order to run simulations using WSL 
+|
+| 17   | 26/02/2025 | Adaptation to WSL (continuation)                | - Resolve the configuration issues                                                |
+|      |            |                                                    | - Be able to run simulations from WSL terminal
+|
 | 18   | 05/03/2025 | Dataset generation and download feature             | - Execute simulations to generate dataset for RAG component                      |
 |      |            |                                                    | - Understand simulation output files                                           |
 |      |            |                                                    | - Add functionality to download output files from Streamlit platform           |
@@ -33,10 +62,17 @@
 | 20   | 19/03/2025 | Fine-tuning Prep & Background Execution             | - Plan the fine-tuning strategy using DeepSeek                                |
 |      |            |                                                    | - Implement background threading for simulations                               |
 |      |            |                                                    | - Fix Re-run button logic to avoid UI freezing                                |
-| 21   | 26/03/2025 | RAG Testing & Model Launch                        | - Test query interface for the model                                           |
-|      |            |                                                    | - Handle simulation output paths and folders                                   |
-|      |            |                                                    | - Launch fine-tuned model and verify responses                                 |
-| 23 | 09/04/2025 | Chat Performance & Simulation Validation    | - Check the running time when asking the integrated chat                  |
-|      |            |                                                    | - Run more different simulations with different parameters and check result |
-| 25 | 23/04/2025| System Analysis & Chat Explainability       | - Find the bandwidth average                                            |
-|      |            |                                                | - Display the reasoning pattern of the chat when answering (chain of thought)|
+| 21   | 26/03/2025 | RAG Testing & and UI part for the Chat            | - Test query interface for the model                                           |
+|      |            |                                                    | - Handle simulation output paths and folders                                   |                     |
+| 22   | 02/04/2025 | Chat Development                                  | - Launch fine-tuned model                                  
+|
+|      |            |                                                    | - Make the chat functional and adapt it to our code
+|
+| 23 | 09/04/2025 | Chat Performance & Simulation Validation    | - Check the running time and performance of the integrated chat                  
+|
+|      |            |                                                 | - Run more different simulations with different parameters and check results 
+|
+| 25 | 23/04/2025 | System Analysis & Chat Reasoning            | - Continue running more simulations and check the results correctness                                         
+|
+|      |            |                                                | - Display the chain of thought of the chat when answering (chain of thought)
+|
