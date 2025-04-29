@@ -41,20 +41,14 @@
 |      |            |                                                    | - Add functionality to download output files from Streamlit platform    |       
 | 19   | 12/03/2025 | DeepSeek implementation                            | - Deepseek r1 guide (MongoDB) - test execution    |                             
 |      |            |                                                    | - Implement Deepseek r1 in the project           |
-| 20   | 19/03/2025 | Fine-tuning Prep & Background Execution             | - Plan the fine-tuning strategy using DeepSeek                                |
-|      |            |                                                    | - Implement background threading for simulations                               |
-|      |            |                                                    | - Fix Re-run button logic to avoid UI freezing                                |
-| 21   | 26/03/2025 | RAG Testing & and UI part for the Chat            | - Test query interface for the model                                           |
-|      |            |                                                    | - Handle simulation output paths and folders                                   |                     |
-| 22   | 02/04/2025 | Chat Development                                  | - Launch fine-tuned model                                  
-|
-|      |            |                                                    | - Make the chat functional and adapt it to our code
-|
-| 23 | 09/04/2025 | Chat Performance & Simulation Validation    | - Check the running time and performance of the integrated chat                  
-|
-|      |            |                                                 | - Run more different simulations with different parameters and check results 
-|
-| 25 | 23/04/2025 | System Analysis & Chat Reasoning            | - Continue running more simulations and check the results correctness                                         
-|
-|      |            |                                                | - Display the chain of thought of the chat when answering (chain of thought)
-|
+| 20   | 19/03/2025 | Fine-tuning Prep & Background Execution             | - Plan the fine-tuning strategy using DeepSeek                    |
+|      |            |                                                    | - Implement background threading for simulations             |
+|      |            |                                                    | - Fix Re-run button logic to avoid UI freezing               |
+| 21   | 26/03/2025 | RAG Testing & and UI part for the Chat            | - Test query interface for the model                 |                          
+|      |            |                                                    | - Handle simulation output paths and folders        |                           
+| 22   | 02/04/2025 | Chat Development                                  | - Launch fine-tuned model           |                       
+|      |            |                                                    | - Make the chat functional and adapt it to our code   |
+| 23 | 09/04/2025 | Chat Performance & Simulation Validation    | - Check the running time and performance of the integrated chat            |
+|      |            |                                                 | - Run more different simulations with different parameters and check results |
+| 25 | 23/04/2025 | System Analysis & Chat Reasoning            | - Continue running more simulations and check the results correctness       |
+|      |            |                                                | - Display the chain of thought of the chat when answering (chain of thought) |
