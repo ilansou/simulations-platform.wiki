@@ -50,5 +50,8 @@
 |      |            |                                                    | - Make the chat functional and adapt it to our code   |
 | 23 | 09/04/2025 | Chat Performance & Simulation Validation    | - Check the running time and performance of the integrated chat            |
 |      |            |                                                 | - Run more different simulations with different parameters and check results |
-| 25 | 23/04/2025 | System Analysis & Chat Reasoning            | - Continue running more simulations and check the results correctness       |
+| 25   | 23/04/2025 | System Analysis & Chat Reasoning            | - Continue running more simulations and check the results correctness       |
 |      |            |                                                | - Display the chain of thought of the chat when answering (chain of thought) |
+| 26   | 30/04/2025 | Debug & Fix the simulation code and add features | - Debug and resolve issues in the existing simulation code to ensure accurate execution.     |
+|      |            |                                                | - Implement necessary conditions to correct and optimize simulation processes |
+|      |            |                                                | - Generate comprehensive configurations and develop a new interface page to display them |
