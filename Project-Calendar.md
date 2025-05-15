@@ -55,6 +55,8 @@
 | 26   | 30/04/2025 | Debug & Fix the simulation code and add features | - Debug and resolve issues in the existing simulation code to ensure accurate execution.     |
 |      |            |                                                | - Implement necessary conditions to correct and optimize simulation processes |
 |      |            |                                                | - Generate comprehensive configurations and develop a new interface page to display them |
-29 | 14/05/2025 | Chat Review & DeepSeek-R1 Debugging | - Discussed what has been implemented so far, including model responses from DeepSeek-R1-Distill-Qwen-1.5B
+| 27   | 07/05/2025 | Code Adaptation                                 | - Adapt the previous code to work with the new simulation code version   |
+|      |            |                                                | - Improve the functionalities and the global logic |
+| 28 | 14/05/2025 | Chat Review & DeepSeek-R1 Debugging | - Discussed what has been implemented so far, including model responses from DeepSeek-R1-Distill-Qwen-1.5B
   |   |   | - Analyzed issues with running the model via API
   |   |   | - Decided to proceed with running the DeepSeek model locally instead
