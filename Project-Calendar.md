@@ -58,5 +58,7 @@
 | 27   | 07/05/2025 | Code Adaptation                                 | - Adapt the previous code to work with the new simulation code version   |
 |      |            |                                                | - Improve the functionalities and the global logic |
 | 28 | 14/05/2025 | Chat Review & DeepSeek-R1 Debugging | - Discussed what has been implemented so far, including model responses from DeepSeek-R1-Distill-Qwen-1.5B
-  |   |   | - Analyzed issues with running the model via API
-  |   |   | - Decided to proceed with running the DeepSeek model locally instead
+|   |   |                                                          | - Analyzed issues with running the model via API |
+|   |   |                                                     | - Decided to proceed with running the DeepSeek model locally instead |
+| 29 | 21/05/2025 | Multiple Simulations Chat Feature | - Enable users to select and interact with multiple simulations within a single chat session |
+|   |   |                                                      |- Enhance the chat interface, with a focus on improving the display of the model's "thinking" or response generation phase | 
