@@ -62,3 +62,4 @@
 |   |   |                                                     | - Decided to proceed with running the DeepSeek model locally instead |
 | 29 | 21/05/2025 | Multiple Simulations Chat Feature | - Enable users to select and interact with multiple simulations within a single chat session |
 |   |   |                                                      |- Enhance the chat interface, with a focus on improving the display of the model's "thinking" or response generation phase | 
+| 30 | 28/05/2025 | Multi-Simulation Support Planning | - Discussed the upcoming feature to support multiple simulations in the chat system.<br> - The goal is to allow users to add, store, and analyze several simulations within a single session.<br> - This will enable comparative analysis and more flexible querying across datasets. |
