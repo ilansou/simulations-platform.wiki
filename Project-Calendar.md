@@ -65,3 +65,6 @@
 | 30 | 28/05/2025 | Multi-Simulation Support Planning | Discussed the upcoming feature to support multiple simulations in the chat system. |
 |    |            |                                  | The goal is to allow users to add, store, and analyze several simulations within a single session. |
 |    |            |                                  | This will enable comparative analysis and more flexible querying across datasets. |
+| 31 | 04/06/2025 | Server Integration and Platform Optimization | Requested approval to utilize the Azrieli server for hosting and running the platform. |
+|    |            |                                  | Successfully migrated the platform to the Azrieli server. |
+|    |            |                                  | Cleaned up and removed obsolete dependencies from the project.
