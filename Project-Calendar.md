@@ -68,3 +68,5 @@
 | 31 | 04/06/2025 | Server Integration and Platform Optimization | Requested approval to utilize the Azrieli server for hosting and running the platform. |
 |    |            |                                  | Successfully migrated the platform to the Azrieli server. |
 |    |            |                                  | Cleaned up and removed obsolete dependencies from the project.
+| 32 | 11/06/2025 | Code Refactoring & Final Report Kick-off | Remove deprecated or unused code segments and dependencies |
+|    |            |                                  | Start drafting the final project report |
