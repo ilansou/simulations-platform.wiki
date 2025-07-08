@@ -70,3 +70,5 @@
 |    |            |                                  | Cleaned up and removed obsolete dependencies from the project.
 | 32 | 11/06/2025 | Code Refactoring & Final Report Kick-off | Remove deprecated or unused code segments and dependencies |
 |    |            |                                  | Start drafting the final project report |
+| 35 | 25/06/2025 | Finalize Report & Prepare Presentation | Complete and submit the final report |
+|    |            |                                  | Develop and rehearse the presentation |
